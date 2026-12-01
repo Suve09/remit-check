@@ -36,6 +36,24 @@ MAX_AMOUNT = 10_000
 SPREAD_MIN, SPREAD_MAX = -0.05, 0.25
 
 
+# Different spellings of the same provider are merged so they count together.
+PROVIDER_ALIASES = {
+    "transferwise": "Wise", "wise": "Wise",
+    "westernunion": "Western Union", "moneygram": "MoneyGram", "ria": "Ria",
+    "remitly": "Remitly", "xoom": "Xoom", "intermex": "Intermex",
+    "smallworld": "Small World", "transfast": "Transfast",
+}
+
+
+def normalize_provider(name):
+    """'  western union ' -> 'Western Union'. Unknown providers are kept as typed (tidied)."""
+    text = "" if name is None or (isinstance(name, float) and pd.isna(name)) else str(name).strip()
+    key = "".join(ch for ch in text.lower() if ch.isalnum())
+    if not key:
+        return "Not given"
+    return PROVIDER_ALIASES.get(key, text)
+
+
 def quarter_label(d):
     return f"{d.year}_{(d.month - 1) // 3 + 1}Q"
 
@@ -93,6 +111,7 @@ def validate_and_cost(df, mid_rate_fn):
         good.append({
             "destination_country": country,
             "community_area": area,
+            "provider": normalize_provider(r["provider"]),
             "quarter": quarter_label(day),
             "total_cost_pct": res["total_cost_pct"] * 100,  # percent, same units as World Bank
             "total_cost_usd": res["total_cost_usd"],
@@ -147,24 +166,51 @@ def build_index(survey, mid_rate_fn, rpw, min_n=MIN_N):
     return out, meta
 
 
+def build_provider_table(survey, mid_rate_fn, rpw, min_n=MIN_N):
+    """Median cost by corridor, provider and quarter. Groups under min_n entries are dropped, same rule as the index."""
+    costed, _ = validate_and_cost(survey, mid_rate_fn)
+    if costed.empty:
+        return pd.DataFrame(), 0
+    costed = costed[costed["provider"] != "Not given"]
+    g = costed.groupby(["destination_country", "provider", "quarter"])
+    cells = g.agg(n=("total_cost_pct", "size"),
+                  median_cost_pct=("total_cost_pct", "median"),
+                  median_cost_usd=("total_cost_usd", "median")).reset_index()
+    kept, dropped = suppress(cells, min_n)
+    out = kept.merge(corridor_benchmark(rpw)[["destination_country", "rpw_corridor_median_pct"]],
+                     on="destination_country", how="left")
+    for col in ("median_cost_pct", "median_cost_usd"):
+        out[col] = out[col].round(2)
+    return out.sort_values(["destination_country", "median_cost_pct"]).reset_index(drop=True), dropped
+
+
 def main(argv):
     survey_path = argv[1] if len(argv) > 1 else "data/demo_synthetic.csv"
     rpw_path = argv[2] if len(argv) > 2 else "data/rpw_from_2016.csv"
     survey, is_synthetic = load_survey(survey_path)
     rpw = load_rpw(rpw_path)
+    mid = lambda cur, day: get_mid_rate(cur, day)
 
-    index, meta = build_index(survey, lambda cur, day: get_mid_rate(cur, day), rpw)
+    index, meta = build_index(survey, mid, rpw)
+    providers, providers_dropped = build_provider_table(survey, mid, rpw)
 
     # A synthetic run can never overwrite or be mistaken for the real index.
     out_path = "data/index_demo_synthetic.csv" if is_synthetic else "data/index_v1.csv"
+    provider_path = "data/provider_demo_synthetic.csv" if is_synthetic else "data/provider_v1.csv"
     index["is_synthetic"] = is_synthetic
     index.to_csv(out_path, index=False)
-    meta.update({"is_synthetic": is_synthetic, "source_file": os.path.basename(survey_path),
+    providers["is_synthetic"] = is_synthetic
+    providers.to_csv(provider_path, index=False)
+
+    meta.update({"provider_cells_suppressed": providers_dropped,
+                 "provider_cells_published": int(len(providers)),
+                 "is_synthetic": is_synthetic, "source_file": os.path.basename(survey_path),
                  "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds")})
     with open(out_path.replace(".csv", "_metadata.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, indent=2)
 
     print(f"Wrote {out_path}")
+    print(f"Wrote {provider_path}")
     print(json.dumps(meta, indent=2))
 
 
