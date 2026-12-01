@@ -1,7 +1,8 @@
 import pandas as pd
 import pytest
 
-from etl.build_index import (ALL_AREAS, KEEP, build_index, quarter_label, suppress, validate_and_cost)
+from etl.build_index import (ALL_AREAS, KEEP, build_index, build_provider_table, normalize_provider,
+                             quarter_label, suppress, validate_and_cost)
 from remitcheck.benchmark import corridor_benchmark
 
 MIDS = {"MXN": 17.85, "INR": 88.0, "PHP": 58.0}
@@ -91,3 +92,18 @@ def test_index_carries_benchmark_and_gap():
     r = index.iloc[0]
     assert r["rpw_corridor_median_pct"] == 4.0
     assert r["gap_to_rpw_median_pct"] == pytest.approx(r["median_cost_pct"] - 4.0, abs=0.01)
+
+
+def test_provider_names_are_merged():
+    assert normalize_provider("  western union ") == "Western Union"
+    assert normalize_provider("TransferWise") == "Wise"
+    assert normalize_provider("Some Local Shop") == "Some Local Shop"
+    assert normalize_provider("") == "Not given"
+
+
+def test_provider_table_hides_small_groups_and_carries_benchmark():
+    rows = [row(provider="Ria") for _ in range(5)] + [row(provider="Wise") for _ in range(3)]
+    table, dropped = build_provider_table(survey(rows), fake_mid, RPW)
+    assert list(table["provider"]) == ["Ria"]
+    assert dropped == 1
+    assert table.loc[0, "rpw_corridor_median_pct"] == 4.0
