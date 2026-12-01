@@ -52,3 +52,5 @@ See [docs/project_charter.md](docs/project_charter.md) for the scope, users, suc
 ## License
 
 MIT. See [LICENSE](LICENSE).
+## Dashboard (synthetic demo data):
+https://public.tableau.com:9443/views/Book1_17640007747120/RemitCheckCommunityCorridorPriceIndex?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
