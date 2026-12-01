@@ -1,0 +1,15 @@
+destination_country,provider,quarter,n,median_cost_pct,median_cost_usd,rpw_corridor_median_pct,is_synthetic
+India,Remitly,2026_4Q,7,3.99,10.66,2.75,True
+India,Ria,2026_4Q,5,4.63,9.62,2.75,True
+India,MoneyGram,2026_4Q,8,5.18,10.59,2.75,True
+India,Western Union,2026_4Q,10,6.39,19.01,2.75,True
+Mexico,Wise,2026_4Q,15,2.05,5.09,4.48,True
+Mexico,Remitly,2026_4Q,26,2.38,4.26,4.48,True
+Mexico,Ria,2026_4Q,24,3.84,10.5,4.48,True
+Mexico,Xoom,2026_4Q,11,4.83,16.32,4.48,True
+Mexico,MoneyGram,2026_4Q,26,5.54,13.64,4.48,True
+Mexico,Western Union,2026_4Q,30,6.64,16.14,4.48,True
+Philippines,Ria,2026_4Q,5,3.43,13.15,3.96,True
+Philippines,Remitly,2026_4Q,7,3.94,13.04,3.96,True
+Philippines,Western Union,2026_4Q,12,6.59,18.6,3.96,True
+Philippines,MoneyGram,2026_4Q,5,7.09,10.76,3.96,True

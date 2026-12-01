@@ -1,201 +1,201 @@
 transfer_date,destination_country,destination_currency,provider,amount_usd,fee_usd,offered_rate,received_local,funding_method,payout_method,tax_line_shown,tax_usd,send_frequency,community_area,is_synthetic
-2026-11-09,Mexico,MXN,Ria,500.0,2.31,18.4288,9214.4,bank_account,cash_pickup,no,,monthly,Chicago Lawn,True
-2026-10-07,Mexico,MXN,Remitly,400.0,2.01,18.5188,7407.52,cash,cash_pickup,yes,4.0,monthly,Hermosa,True
-2026-10-25,India,INR,Remitly,200.0,1.41,86.2884,17257.68,credit_card,bank_deposit,no,,few_per_year,Albany Park,True
-2026-10-20,Mexico,MXN,MoneyGram,500.0,3.86,17.978,8989.0,cash,cash_pickup,no,,weekly,Avondale,True
-2026-11-08,Mexico,MXN,Ria,300.0,4.29,18.2547,5476.41,bank_account,bank_deposit,no,,few_per_year,Archer Heights,True
-2026-10-09,Mexico,MXN,Wise,600.0,3.32,18.583,11149.8,bank_account,bank_deposit,no,,monthly,Lower West Side,True
-2026-10-08,Mexico,MXN,Remitly,600.0,1.6,18.2856,10971.36,bank_account,cash_pickup,no,,monthly,Belmont Cragin,True
-2026-11-02,Mexico,MXN,Xoom,500.0,3.99,17.8911,8945.55,credit_card,cash_pickup,no,,monthly,Hermosa,True
-2026-11-03,Mexico,MXN,Western Union,250.0,5.46,17.8511,4462.77,bank_account,mobile_wallet,no,,few_per_year,Archer Heights,True
-2026-10-03,Mexico,MXN,Remitly,400.0,0.51,18.3407,7336.28,bank_account,cash_pickup,no,,monthly,Gage Park,True
-2026-10-05,Philippines,PHP,Western Union,500.0,4.9,54.6336,27316.8,cash,bank_deposit,no,,monthly,Rogers Park,True
-2026-10-06,Mexico,MXN,Western Union,300.0,6.08,17.5923,5277.69,cash,cash_pickup,no,,monthly,Brighton Park,True
-2026-10-21,Mexico,MXN,Western Union,500.0,6.14,17.9159,8957.95,debit_card,bank_deposit,no,,monthly,Albany Park,True
-2026-10-19,Philippines,PHP,Wise,200.0,1.63,57.8591,11571.82,bank_account,cash_pickup,no,,weekly,Avondale,True
-2026-10-13,Philippines,PHP,Remitly,600.0,1.72,56.6811,34008.66,bank_account,bank_deposit,no,,twice_monthly,Lower West Side,True
-2026-10-31,Mexico,MXN,Western Union,300.0,3.87,18.1322,5439.66,credit_card,bank_deposit,no,,twice_monthly,Gage Park,True
-2026-10-22,Mexico,MXN,Western Union,400.0,3.7,17.973,7189.2,cash,cash_pickup,no,,monthly,Brighton Park,True
-2026-10-29,India,INR,Ria,100.0,4.11,84.3042,8430.42,cash,bank_deposit,unsure,,few_per_year,West Ridge,True
-2026-10-09,Mexico,MXN,Remitly,100.0,2.68,18.1884,1818.84,bank_account,cash_pickup,no,,twice_monthly,Portage Park,True
-2026-10-27,Mexico,MXN,Ria,300.0,4.03,18.2429,5472.87,cash,bank_deposit,no,,twice_monthly,Brighton Park,True
-2026-10-15,Mexico,MXN,Ria,500.0,3.91,18.3893,9194.65,bank_account,cash_pickup,no,,weekly,South Lawndale,True
-2026-10-23,Mexico,MXN,MoneyGram,500.0,4.82,18.2323,9116.15,bank_account,mobile_wallet,no,,monthly,Archer Heights,True
-2026-10-14,India,INR,Remitly,200.0,2.98,85.9696,17193.92,bank_account,bank_deposit,no,,monthly,Albany Park,True
-2026-10-12,India,INR,Western Union,250.0,5.7,84.0509,21012.72,cash,bank_deposit,no,,monthly,South Lawndale,True
-2026-10-17,Mexico,MXN,Remitly,150.0,1.82,18.1959,2729.39,cash,bank_deposit,no,,monthly,South Lawndale,True
-2026-10-21,Mexico,MXN,Western Union,150.0,5.85,17.7498,2662.47,credit_card,cash_pickup,no,,monthly,West Ridge,True
-2026-10-08,India,INR,Remitly,300.0,1.78,86.231,25869.3,bank_account,mobile_wallet,no,,monthly,Portage Park,True
-2026-10-19,India,INR,Xoom,300.0,3.62,84.1076,25232.28,cash,cash_pickup,unsure,,monthly,Gage Park,True
-2026-10-22,Philippines,PHP,Remitly,150.0,1.76,56.6691,8500.36,bank_account,bank_deposit,no,,twice_monthly,South Lawndale,True
-2026-10-20,Philippines,PHP,Western Union,150.0,5.31,55.5173,8327.59,debit_card,bank_deposit,no,,weekly,Albany Park,True
-2026-10-02,Mexico,MXN,MoneyGram,200.0,4.7,18.1653,3633.06,bank_account,bank_deposit,no,,monthly,Rogers Park,True
-2026-10-21,India,INR,MoneyGram,250.0,4.63,85.4134,21353.35,cash,bank_deposit,no,,twice_monthly,West Ridge,True
-2026-11-10,Mexico,MXN,Western Union,100.0,3.8,18.1633,1816.33,debit_card,bank_deposit,no,,monthly,Chicago Lawn,True
-2026-10-26,Mexico,MXN,Wise,200.0,0.42,18.4344,3686.88,debit_card,mobile_wallet,no,,monthly,Archer Heights,True
-2026-11-05,India,INR,Ria,250.0,3.2,85.4078,21351.95,debit_card,bank_deposit,no,,monthly,Rogers Park,True
-2026-11-03,India,INR,MoneyGram,200.0,4.18,85.2131,17042.62,bank_account,mobile_wallet,no,,monthly,Hermosa,True
-2026-10-02,India,INR,Western Union,300.0,4.4,84.6399,25391.97,bank_account,bank_deposit,no,,monthly,Portage Park,True
-2026-10-11,India,INR,MoneyGram,100.0,5.25,85.11,8511.0,credit_card,bank_deposit,no,,few_per_year,South Lawndale,True
-2026-10-11,Mexico,MXN,MoneyGram,500.0,4.48,17.9057,8952.85,debit_card,cash_pickup,no,,few_per_year,Gage Park,True
-2026-10-28,Mexico,MXN,Western Union,300.0,5.5,17.6274,5288.22,cash,cash_pickup,no,,twice_monthly,Chicago Lawn,True
-2026-10-08,India,INR,Wise,500.0,2.96,86.8143,43407.15,bank_account,bank_deposit,no,,monthly,Portage Park,True
-2026-10-16,India,INR,Western Union,300.0,5.63,84.2474,25274.22,bank_account,bank_deposit,no,,twice_monthly,Edgewater,True
-2026-10-08,Mexico,MXN,Wise,150.0,1.69,18.367,2755.05,bank_account,mobile_wallet,no,,monthly,Brighton Park,True
-2026-10-20,Mexico,MXN,Remitly,600.0,1.83,18.2745,10964.7,credit_card,cash_pickup,no,,twice_monthly,West Ridge,True
-2026-10-26,Mexico,MXN,Ria,500.0,2.64,17.8524,8926.2,bank_account,cash_pickup,no,,twice_monthly,Brighton Park,True
-2026-10-29,Mexico,MXN,Wise,300.0,2.54,18.6,5580.0,bank_account,bank_deposit,no,,monthly,West Ridge,True
-2026-11-10,Mexico,MXN,MoneyGram,150.0,3.85,17.6907,2653.61,debit_card,bank_deposit,no,,twice_monthly,Gage Park,True
-2026-10-27,Mexico,MXN,Remitly,250.0,1.76,18.1624,4540.6,cash,bank_deposit,no,,twice_monthly,Avondale,True
-2026-10-12,Philippines,PHP,Wise,500.0,1.66,57.7611,28880.55,bank_account,bank_deposit,no,,weekly,Albany Park,True
-2026-10-22,Mexico,MXN,MoneyGram,600.0,3.31,17.817,10690.2,debit_card,cash_pickup,no,,weekly,Chicago Lawn,True
-2026-11-09,India,INR,Remitly,250.0,1.36,85.5945,21398.62,bank_account,bank_deposit,no,,monthly,South Lawndale,True
-2026-10-14,India,INR,Ria,100.0,3.96,85.8447,8584.47,credit_card,mobile_wallet,no,,monthly,Brighton Park,True
-2026-10-12,Mexico,MXN,Ria,500.0,3.07,18.3079,9153.95,cash,bank_deposit,no,,monthly,Albany Park,True
-2026-10-21,Mexico,MXN,Xoom,400.0,3.6,18.1558,7262.32,cash,cash_pickup,yes,4.0,monthly,South Lawndale,True
-2026-10-26,Mexico,MXN,Western Union,300.0,4.97,17.6065,5281.95,cash,bank_deposit,unsure,,twice_monthly,Albany Park,True
-2026-11-02,India,INR,Wise,500.0,1.94,88.0,44000.0,bank_account,bank_deposit,no,,few_per_year,West Ridge,True
-2026-10-17,Mexico,MXN,Remitly,300.0,3.01,17.9159,5374.77,bank_account,bank_deposit,no,,few_per_year,Lower West Side,True
-2026-11-03,Mexico,MXN,Wise,150.0,4.49,18.6,2790.0,bank_account,bank_deposit,no,,twice_monthly,Brighton Park,True
-2026-10-26,Philippines,PHP,Remitly,400.0,2.79,56.6007,22640.28,bank_account,bank_deposit,no,,monthly,Avondale,True
-2026-10-04,Mexico,MXN,Remitly,200.0,1.94,18.3992,3679.84,bank_account,cash_pickup,no,,monthly,Portage Park,True
-2026-10-11,Mexico,MXN,MoneyGram,200.0,5.82,17.6557,3531.14,bank_account,bank_deposit,no,,twice_monthly,South Lawndale,True
-2026-11-04,Mexico,MXN,Western Union,600.0,4.0,17.844,10706.4,cash,bank_deposit,no,,weekly,Avondale,True
-2026-10-17,Mexico,MXN,Wise,200.0,2.45,18.5486,3709.72,bank_account,cash_pickup,no,,twice_monthly,South Lawndale,True
-2026-11-01,Mexico,MXN,Wise,150.0,1.75,18.4331,2764.97,bank_account,bank_deposit,no,,twice_monthly,Brighton Park,True
-2026-10-29,Philippines,PHP,Ria,300.0,2.76,56.4387,16931.61,debit_card,bank_deposit,no,,few_per_year,Albany Park,True
-2026-10-11,Mexico,MXN,Wise,200.0,2.47,18.5807,3716.14,debit_card,cash_pickup,no,,twice_monthly,Brighton Park,True
-2026-10-19,Mexico,MXN,Wise,300.0,4.59,18.4316,5529.48,debit_card,cash_pickup,no,,monthly,Archer Heights,True
-2026-10-23,Mexico,MXN,Ria,250.0,4.0,18.2801,4570.03,cash,cash_pickup,no,,monthly,West Ridge,True
-2026-10-23,Mexico,MXN,Xoom,500.0,3.72,17.9407,8970.35,bank_account,cash_pickup,no,,monthly,Hermosa,True
-2026-10-07,Philippines,PHP,Xoom,250.0,3.91,56.078,14019.5,cash,bank_deposit,no,,twice_monthly,West Ridge,True
-2026-10-11,Mexico,MXN,Ria,400.0,3.05,18.1567,7262.68,cash,bank_deposit,no,,monthly,Gage Park,True
-2026-10-22,Philippines,PHP,Remitly,150.0,2.02,57.6928,8653.92,bank_account,mobile_wallet,no,,monthly,Gage Park,True
-2026-10-27,Mexico,MXN,MoneyGram,400.0,4.2,18.089,7235.6,debit_card,cash_pickup,no,,weekly,Brighton Park,True
-2026-10-14,Mexico,MXN,Western Union,150.0,4.09,17.9608,2694.12,debit_card,bank_deposit,no,,twice_monthly,South Lawndale,True
-2026-11-07,Mexico,MXN,Western Union,200.0,5.44,17.9552,3591.04,bank_account,cash_pickup,no,,weekly,West Ridge,True
-2026-10-30,Mexico,MXN,Xoom,150.0,2.66,18.1455,2721.82,debit_card,cash_pickup,no,,monthly,South Lawndale,True
-2026-10-18,Mexico,MXN,Xoom,300.0,4.59,18.0584,5417.52,cash,cash_pickup,yes,3.0,few_per_year,South Lawndale,True
-2026-10-03,Mexico,MXN,Wise,200.0,2.2,18.6,3720.0,bank_account,bank_deposit,no,,twice_monthly,Portage Park,True
-2026-10-13,Philippines,PHP,Ria,500.0,3.36,56.6401,28320.05,credit_card,mobile_wallet,no,,monthly,Lower West Side,True
-2026-10-17,Mexico,MXN,Western Union,150.0,4.98,17.8383,2675.74,debit_card,bank_deposit,no,,weekly,Avondale,True
-2026-10-15,Mexico,MXN,Ria,500.0,2.99,18.1901,9095.05,bank_account,cash_pickup,no,,monthly,Belmont Cragin,True
-2026-10-11,Mexico,MXN,Western Union,300.0,4.19,17.9112,5373.36,debit_card,bank_deposit,no,,monthly,Belmont Cragin,True
-2026-11-06,Mexico,MXN,MoneyGram,200.0,4.35,17.9432,3588.64,cash,cash_pickup,unsure,,few_per_year,Chicago Lawn,True
-2026-10-01,Philippines,PHP,Ria,200.0,3.23,56.9274,11385.48,bank_account,bank_deposit,no,,monthly,South Lawndale,True
-2026-10-17,India,INR,Remitly,600.0,0.99,85.2511,51150.66,cash,cash_pickup,yes,6.0,twice_monthly,Archer Heights,True
-2026-10-22,Mexico,MXN,MoneyGram,600.0,4.06,18.1231,10873.86,cash,cash_pickup,unsure,,few_per_year,Brighton Park,True
-2026-10-31,Mexico,MXN,Western Union,400.0,5.0,17.9436,7177.44,credit_card,mobile_wallet,no,,twice_monthly,South Lawndale,True
-2026-10-25,India,INR,MoneyGram,300.0,4.65,84.9722,25491.66,bank_account,mobile_wallet,no,,monthly,South Lawndale,True
-2026-10-20,Mexico,MXN,Western Union,300.0,4.72,17.8367,5351.01,cash,bank_deposit,unsure,,twice_monthly,Chicago Lawn,True
-2026-10-19,Mexico,MXN,MoneyGram,300.0,4.65,18.0117,5403.51,debit_card,bank_deposit,no,,monthly,Chicago Lawn,True
-2026-10-26,Mexico,MXN,Wise,300.0,2.69,18.4475,5534.25,debit_card,cash_pickup,no,,twice_monthly,Albany Park,True
-2026-11-02,Philippines,PHP,Ria,300.0,3.24,56.9522,17085.66,bank_account,bank_deposit,no,,twice_monthly,Chicago Lawn,True
-2026-10-04,Philippines,PHP,MoneyGram,300.0,4.3,56.1803,16854.09,credit_card,bank_deposit,no,,monthly,Chicago Lawn,True
-2026-11-04,India,INR,Ria,500.0,3.25,85.1049,42552.45,credit_card,bank_deposit,no,,few_per_year,Rogers Park,True
-2026-10-27,Mexico,MXN,Remitly,600.0,0.49,18.3316,10998.96,cash,bank_deposit,yes,6.0,monthly,Archer Heights,True
-2026-10-02,Philippines,PHP,MoneyGram,200.0,3.77,56.1343,11226.86,bank_account,mobile_wallet,no,,twice_monthly,Brighton Park,True
-2026-10-14,Mexico,MXN,MoneyGram,200.0,4.02,17.9109,3582.18,cash,bank_deposit,yes,2.0,twice_monthly,Belmont Cragin,True
-2026-10-05,Mexico,MXN,Ria,150.0,2.89,18.0693,2710.39,bank_account,bank_deposit,no,,monthly,West Ridge,True
-2026-10-22,Mexico,MXN,MoneyGram,150.0,4.74,18.0348,2705.22,bank_account,cash_pickup,no,,monthly,South Lawndale,True
-2026-10-28,Mexico,MXN,Western Union,400.0,6.69,17.9573,7182.92,bank_account,cash_pickup,no,,monthly,South Lawndale,True
-2026-10-04,Mexico,MXN,Ria,150.0,3.23,18.1161,2717.41,debit_card,cash_pickup,no,,monthly,Belmont Cragin,True
-2026-10-10,Mexico,MXN,Remitly,500.0,2.0,18.2495,9124.75,credit_card,bank_deposit,no,,monthly,Chicago Lawn,True
-2026-11-10,Mexico,MXN,Remitly,150.0,1.74,18.4544,2768.16,bank_account,bank_deposit,no,,weekly,Chicago Lawn,True
-2026-10-12,Mexico,MXN,Ria,600.0,3.96,18.2304,10938.24,bank_account,cash_pickup,no,,monthly,Gage Park,True
-2026-11-07,Mexico,MXN,MoneyGram,400.0,4.17,17.713,7085.2,bank_account,bank_deposit,no,,monthly,Archer Heights,True
-2026-10-21,Mexico,MXN,Xoom,250.0,4.84,17.9122,4478.05,cash,bank_deposit,no,,monthly,Lower West Side,True
-2026-10-28,Mexico,MXN,MoneyGram,300.0,3.67,18.0812,5424.36,bank_account,mobile_wallet,no,,monthly,Belmont Cragin,True
-2026-10-24,Mexico,MXN,MoneyGram,100.0,4.55,18.0957,1809.57,cash,bank_deposit,no,,monthly,South Lawndale,True
-2026-10-20,Mexico,MXN,Remitly,500.0,3.4,18.3613,9180.65,cash,bank_deposit,yes,5.0,few_per_year,Lower West Side,True
-2026-11-09,Mexico,MXN,Western Union,100.0,5.44,17.8124,1781.24,bank_account,mobile_wallet,no,,monthly,South Lawndale,True
-2026-10-05,India,INR,Ria,600.0,3.89,85.6771,51406.26,bank_account,bank_deposit,no,,few_per_year,Hermosa,True
-2026-10-19,Mexico,MXN,Remitly,300.0,2.84,18.2842,5485.26,bank_account,cash_pickup,no,,monthly,Archer Heights,True
-2026-10-11,India,INR,Remitly,200.0,2.75,86.9869,17397.38,cash,bank_deposit,unsure,,monthly,Avondale,True
-2026-10-19,Mexico,MXN,Xoom,300.0,4.37,18.1867,5456.01,debit_card,cash_pickup,no,,monthly,South Lawndale,True
-2026-10-02,Mexico,MXN,Western Union,400.0,4.55,17.8687,7147.48,cash,cash_pickup,no,,few_per_year,Brighton Park,True
-2026-11-05,Mexico,MXN,MoneyGram,150.0,4.57,17.9655,2694.82,debit_card,bank_deposit,no,,twice_monthly,Gage Park,True
-2026-10-09,Mexico,MXN,Ria,150.0,3.64,18.1868,2728.02,cash,cash_pickup,unsure,,twice_monthly,Brighton Park,True
-2026-10-31,Mexico,MXN,Western Union,250.0,4.23,17.9442,4486.05,cash,cash_pickup,unsure,,weekly,West Ridge,True
-2026-10-18,Mexico,MXN,Xoom,500.0,4.97,17.9843,8992.15,bank_account,bank_deposit,no,,monthly,Rogers Park,True
-2026-10-20,Philippines,PHP,Western Union,400.0,3.9,55.1679,22067.16,credit_card,bank_deposit,no,,twice_monthly,Lower West Side,True
-2026-10-04,Philippines,PHP,Western Union,300.0,4.91,55.4397,16631.91,credit_card,mobile_wallet,no,,few_per_year,Gage Park,True
-2026-10-21,Mexico,MXN,Wise,200.0,2.61,18.5156,3703.12,bank_account,cash_pickup,no,,weekly,Belmont Cragin,True
-2026-11-01,Mexico,MXN,MoneyGram,300.0,3.43,18.0009,5400.27,cash,cash_pickup,no,,few_per_year,Belmont Cragin,True
-2026-11-03,Mexico,MXN,Remitly,300.0,2.38,18.3922,5517.66,credit_card,cash_pickup,no,,twice_monthly,Archer Heights,True
-2026-10-31,Philippines,PHP,Western Union,100.0,3.3,55.2411,5524.11,cash,bank_deposit,no,,monthly,Avondale,True
-2026-10-14,India,INR,MoneyGram,150.0,4.45,84.3968,12659.52,debit_card,bank_deposit,no,,monthly,Avondale,True
-2026-10-09,Mexico,MXN,Remitly,500.0,1.51,18.3065,9153.25,bank_account,mobile_wallet,no,,monthly,Avondale,True
-2026-10-26,Mexico,MXN,MoneyGram,300.0,4.17,17.68,5304.0,debit_card,bank_deposit,no,,twice_monthly,Archer Heights,True
-2026-10-16,Mexico,MXN,Ria,600.0,2.38,18.2377,10942.62,debit_card,cash_pickup,no,,monthly,Hermosa,True
-2026-10-15,Philippines,PHP,MoneyGram,150.0,5.31,56.5692,8485.38,cash,bank_deposit,yes,1.5,few_per_year,West Ridge,True
-2026-11-10,Mexico,MXN,Ria,250.0,4.28,18.3233,4580.82,bank_account,cash_pickup,no,,weekly,Hermosa,True
-2026-10-27,India,INR,MoneyGram,150.0,4.61,86.3921,12958.82,bank_account,cash_pickup,no,,weekly,Avondale,True
-2026-10-15,Mexico,MXN,Remitly,500.0,2.4,18.4048,9202.4,cash,cash_pickup,yes,5.0,twice_monthly,Avondale,True
-2026-11-03,Mexico,MXN,MoneyGram,200.0,3.91,17.9968,3599.36,debit_card,cash_pickup,no,,monthly,Norwood Park,True
-2026-10-26,Mexico,MXN,Ria,250.0,3.77,18.2763,4569.07,cash,mobile_wallet,no,,monthly,Avondale,True
-2026-10-02,India,INR,Western Union,100.0,6.67,85.7937,8579.37,cash,bank_deposit,yes,1.0,monthly,Chicago Lawn,True
-2026-10-24,Mexico,MXN,Western Union,100.0,5.46,17.6013,1760.13,cash,bank_deposit,yes,1.0,monthly,Brighton Park,True
-2026-10-26,Mexico,MXN,Xoom,400.0,3.07,17.9844,7193.76,bank_account,cash_pickup,no,,few_per_year,Rogers Park,True
-2026-10-20,Mexico,MXN,Western Union,150.0,5.45,17.8099,2671.48,cash,bank_deposit,yes,1.5,weekly,Brighton Park,True
-2026-10-23,Philippines,PHP,MoneyGram,300.0,4.78,55.4957,16648.71,cash,bank_deposit,yes,3.0,twice_monthly,Albany Park,True
-2026-11-08,Philippines,PHP,Western Union,200.0,4.79,55.6133,11122.66,bank_account,cash_pickup,no,,few_per_year,Belmont Cragin,True
-2026-11-08,Mexico,MXN,MoneyGram,400.0,4.11,18.0046,7201.84,bank_account,bank_deposit,no,,monthly,South Lawndale,True
-2026-11-02,Philippines,PHP,Western Union,400.0,5.39,55.5883,22235.32,bank_account,mobile_wallet,no,,monthly,Archer Heights,True
-2026-10-02,Philippines,PHP,Western Union,600.0,5.69,56.16,33696.0,cash,bank_deposit,no,,monthly,Belmont Cragin,True
-2026-10-07,Mexico,MXN,MoneyGram,300.0,5.25,17.8971,5369.13,credit_card,cash_pickup,no,,twice_monthly,Archer Heights,True
-2026-10-18,Philippines,PHP,Western Union,300.0,4.54,55.8306,16749.18,bank_account,bank_deposit,no,,twice_monthly,Portage Park,True
-2026-10-26,Philippines,PHP,Xoom,200.0,3.59,56.0278,11205.56,credit_card,mobile_wallet,no,,monthly,Albany Park,True
-2026-10-09,Mexico,MXN,Western Union,600.0,5.13,17.9447,10766.82,debit_card,cash_pickup,no,,monthly,Gage Park,True
-2026-10-02,India,INR,Western Union,250.0,5.31,84.163,21040.75,debit_card,bank_deposit,no,,monthly,Avondale,True
-2026-11-03,Mexico,MXN,Remitly,100.0,0.79,18.1154,1811.54,debit_card,cash_pickup,no,,monthly,Albany Park,True
-2026-11-10,Mexico,MXN,Western Union,150.0,4.04,17.813,2671.95,bank_account,bank_deposit,no,,twice_monthly,Portage Park,True
-2026-10-09,Mexico,MXN,MoneyGram,300.0,4.43,18.0461,5413.83,debit_card,cash_pickup,no,,few_per_year,Archer Heights,True
-2026-10-13,Mexico,MXN,Ria,150.0,3.1,18.3185,2747.78,debit_card,bank_deposit,no,,monthly,Archer Heights,True
-2026-10-26,Mexico,MXN,Western Union,200.0,5.69,17.7216,3544.32,credit_card,cash_pickup,no,,monthly,Gage Park,True
-2026-10-13,Mexico,MXN,Western Union,250.0,5.27,18.153,4538.25,bank_account,bank_deposit,no,,few_per_year,Chicago Lawn,True
-2026-10-31,Mexico,MXN,Remitly,100.0,0.49,18.2014,1820.14,bank_account,mobile_wallet,no,,weekly,West Ridge,True
-2026-11-08,Mexico,MXN,Wise,250.0,2.67,18.2995,4574.88,bank_account,bank_deposit,no,,few_per_year,West Ridge,True
-2026-11-10,Philippines,PHP,Western Union,150.0,4.75,55.3901,8308.51,debit_card,bank_deposit,no,,few_per_year,South Lawndale,True
-2026-10-18,Mexico,MXN,Western Union,300.0,5.03,17.8636,5359.08,credit_card,bank_deposit,no,,monthly,South Lawndale,True
-2026-10-09,India,INR,Remitly,500.0,2.66,86.7318,43365.9,bank_account,mobile_wallet,no,,monthly,Norwood Park,True
-2026-10-14,Mexico,MXN,Remitly,200.0,1.7,18.265,3653.0,cash,cash_pickup,yes,2.0,monthly,Hermosa,True
-2026-10-26,Philippines,PHP,Remitly,200.0,0.29,57.0608,11412.16,bank_account,bank_deposit,no,,weekly,Avondale,True
-2026-10-29,Mexico,MXN,Wise,250.0,3.03,18.6,4650.0,debit_card,bank_deposit,no,,monthly,Hermosa,True
-2026-11-10,Mexico,MXN,Remitly,600.0,2.56,18.5908,11154.48,bank_account,bank_deposit,no,,monthly,Archer Heights,True
-2026-10-02,Mexico,MXN,Xoom,400.0,4.94,17.9341,7173.64,cash,bank_deposit,no,,twice_monthly,Archer Heights,True
-2026-11-02,Philippines,PHP,Western Union,300.0,5.81,55.5343,16660.29,bank_account,bank_deposit,no,,monthly,Chicago Lawn,True
-2026-10-19,India,INR,Western Union,500.0,5.5,85.1331,42566.55,cash,cash_pickup,no,,twice_monthly,Archer Heights,True
-2026-10-09,Mexico,MXN,Remitly,100.0,2.64,18.4358,1843.58,cash,bank_deposit,yes,1.0,monthly,Archer Heights,True
-2026-10-20,India,INR,Western Union,300.0,4.18,83.8726,25161.78,debit_card,bank_deposit,no,,monthly,Belmont Cragin,True
-2026-10-29,Mexico,MXN,Western Union,200.0,4.56,17.8962,3579.24,cash,cash_pickup,no,,monthly,Gage Park,True
-2026-11-01,India,INR,Xoom,600.0,3.61,85.3552,51213.12,cash,bank_deposit,no,,monthly,South Lawndale,True
-2026-11-10,Mexico,MXN,Ria,200.0,3.56,18.1146,3622.92,debit_card,mobile_wallet,no,,few_per_year,Archer Heights,True
-2026-10-25,India,INR,Xoom,500.0,3.96,84.9091,42454.55,bank_account,bank_deposit,no,,monthly,Hermosa,True
-2026-10-14,Mexico,MXN,MoneyGram,150.0,5.3,18.1596,2723.94,cash,mobile_wallet,no,,twice_monthly,Brighton Park,True
-2026-10-14,Mexico,MXN,Ria,400.0,3.06,18.1068,7242.72,cash,cash_pickup,unsure,,few_per_year,Chicago Lawn,True
-2026-11-04,Mexico,MXN,Ria,600.0,4.29,18.1554,10893.24,cash,bank_deposit,yes,6.0,few_per_year,Albany Park,True
-2026-11-07,India,INR,Western Union,150.0,5.59,83.943,12591.45,debit_card,bank_deposit,no,,twice_monthly,Portage Park,True
-2026-11-01,Mexico,MXN,Western Union,500.0,5.52,17.6198,8809.9,cash,cash_pickup,no,,weekly,West Ridge,True
-2026-10-21,Philippines,PHP,Remitly,600.0,1.22,56.6734,34004.04,cash,bank_deposit,yes,6.0,monthly,Belmont Cragin,True
-2026-10-28,Mexico,MXN,Ria,300.0,3.65,18.0056,5401.68,debit_card,cash_pickup,no,,few_per_year,Gage Park,True
-2026-11-06,Mexico,MXN,Wise,150.0,2.21,18.3096,2746.44,bank_account,cash_pickup,no,,monthly,Archer Heights,True
-2026-10-19,India,INR,MoneyGram,100.0,5.61,84.7461,8474.61,bank_account,bank_deposit,no,,monthly,Lower West Side,True
-2026-10-13,Mexico,MXN,Remitly,150.0,2.24,18.4578,2768.67,cash,cash_pickup,yes,1.5,few_per_year,Albany Park,True
-2026-10-22,Philippines,PHP,Remitly,600.0,0.42,56.6342,33980.52,cash,bank_deposit,no,,monthly,Rogers Park,True
-2026-10-16,Philippines,PHP,MoneyGram,150.0,2.82,54.8871,8233.06,credit_card,bank_deposit,no,,monthly,West Ridge,True
-2026-11-09,India,INR,Western Union,200.0,4.38,83.7422,16748.44,bank_account,mobile_wallet,no,,monthly,Brighton Park,True
-2026-10-05,India,INR,Western Union,500.0,3.78,85.5402,42770.1,cash,bank_deposit,yes,5.0,monthly,Brighton Park,True
-2026-10-07,Mexico,MXN,Western Union,300.0,4.18,18.0546,5416.38,debit_card,cash_pickup,no,,monthly,Gage Park,True
-2026-10-18,Philippines,PHP,Western Union,400.0,4.43,54.7382,21895.28,bank_account,bank_deposit,no,,few_per_year,Belmont Cragin,True
-2026-10-21,India,INR,MoneyGram,500.0,5.54,86.1822,43091.1,bank_account,cash_pickup,no,,twice_monthly,Gage Park,True
-2026-10-23,Philippines,PHP,Ria,500.0,3.78,57.008,28504.0,debit_card,bank_deposit,no,,twice_monthly,Brighton Park,True
-2026-10-08,Mexico,MXN,MoneyGram,300.0,3.94,18.0117,5403.51,cash,bank_deposit,no,,monthly,West Ridge,True
-2026-10-25,Mexico,MXN,Ria,150.0,4.0,18.1841,2727.62,cash,bank_deposit,no,,twice_monthly,Portage Park,True
-2026-10-18,Mexico,MXN,Remitly,600.0,2.11,18.3113,10986.78,bank_account,cash_pickup,no,,weekly,Belmont Cragin,True
-2026-10-28,Mexico,MXN,Remitly,250.0,3.69,18.2277,4556.92,debit_card,cash_pickup,no,,few_per_year,South Lawndale,True
-2026-10-04,Mexico,MXN,Remitly,300.0,3.23,18.3936,5518.08,credit_card,bank_deposit,no,,monthly,Rogers Park,True
-2026-10-26,Mexico,MXN,Ria,150.0,3.89,18.1757,2726.36,bank_account,cash_pickup,no,,twice_monthly,Brighton Park,True
-2026-10-22,Mexico,MXN,Xoom,100.0,4.6,17.7822,1778.22,debit_card,bank_deposit,no,,monthly,South Lawndale,True
-2026-11-01,Mexico,MXN,MoneyGram,400.0,4.62,18.2166,7286.64,debit_card,bank_deposit,no,,twice_monthly,Albany Park,True
-2026-10-23,Mexico,MXN,Ria,600.0,4.84,18.1956,10917.36,cash,cash_pickup,no,,twice_monthly,Gage Park,True
+2026-11-09,Mexico,MXN,Ria,500.0,2.31,18.3516,9175.8,bank_account,cash_pickup,no,,monthly,Chicago Lawn,True
+2026-10-07,Mexico,MXN,Remitly,400.0,2.01,18.4412,7376.48,cash,cash_pickup,yes,4.0,monthly,Hermosa,True
+2026-10-25,India,INR,Remitly,200.0,1.41,93.1178,18623.56,credit_card,bank_deposit,no,,few_per_year,Albany Park,True
+2026-10-20,Mexico,MXN,MoneyGram,500.0,3.86,17.9027,8951.35,cash,cash_pickup,no,,weekly,Avondale,True
+2026-11-08,Mexico,MXN,Ria,300.0,4.29,18.1783,5453.49,bank_account,bank_deposit,no,,few_per_year,Archer Heights,True
+2026-10-09,Mexico,MXN,Wise,600.0,3.32,18.5052,11103.12,bank_account,bank_deposit,no,,monthly,Lower West Side,True
+2026-10-08,Mexico,MXN,Remitly,600.0,1.6,18.209,10925.4,bank_account,cash_pickup,no,,monthly,Belmont Cragin,True
+2026-11-02,Mexico,MXN,Xoom,500.0,3.99,17.8162,8908.1,credit_card,cash_pickup,no,,monthly,Hermosa,True
+2026-11-03,Mexico,MXN,Western Union,250.0,5.46,17.7763,4444.07,bank_account,mobile_wallet,no,,few_per_year,Archer Heights,True
+2026-10-03,Mexico,MXN,Remitly,400.0,0.51,18.2639,7305.56,bank_account,cash_pickup,no,,monthly,Gage Park,True
+2026-10-05,Philippines,PHP,Western Union,500.0,4.9,59.359,29679.5,cash,bank_deposit,no,,monthly,Rogers Park,True
+2026-10-06,Mexico,MXN,Western Union,300.0,6.08,17.5186,5255.58,cash,cash_pickup,no,,monthly,Brighton Park,True
+2026-10-21,Mexico,MXN,Western Union,500.0,6.14,17.8408,8920.4,debit_card,bank_deposit,no,,monthly,Albany Park,True
+2026-10-19,Philippines,PHP,Wise,200.0,1.63,62.8635,12572.7,bank_account,cash_pickup,no,,weekly,Avondale,True
+2026-10-13,Philippines,PHP,Remitly,600.0,1.72,61.5836,36950.16,bank_account,bank_deposit,no,,twice_monthly,Lower West Side,True
+2026-10-31,Mexico,MXN,Western Union,300.0,3.87,18.0563,5416.89,credit_card,bank_deposit,no,,twice_monthly,Gage Park,True
+2026-10-22,Mexico,MXN,Western Union,400.0,3.7,17.8977,7159.08,cash,cash_pickup,no,,monthly,Brighton Park,True
+2026-10-29,India,INR,Ria,100.0,4.11,90.9766,9097.66,cash,bank_deposit,unsure,,few_per_year,West Ridge,True
+2026-10-09,Mexico,MXN,Remitly,100.0,2.68,18.1122,1811.22,bank_account,cash_pickup,no,,twice_monthly,Portage Park,True
+2026-10-27,Mexico,MXN,Ria,300.0,4.03,18.1664,5449.92,cash,bank_deposit,no,,twice_monthly,Brighton Park,True
+2026-10-15,Mexico,MXN,Ria,500.0,3.91,18.3123,9156.15,bank_account,cash_pickup,no,,weekly,South Lawndale,True
+2026-10-23,Mexico,MXN,MoneyGram,500.0,4.82,18.1559,9077.95,bank_account,mobile_wallet,no,,monthly,Archer Heights,True
+2026-10-14,India,INR,Remitly,200.0,2.98,92.7738,18554.76,bank_account,bank_deposit,no,,monthly,Albany Park,True
+2026-10-12,India,INR,Western Union,250.0,5.7,90.7032,22675.8,cash,bank_deposit,no,,monthly,South Lawndale,True
+2026-10-17,Mexico,MXN,Remitly,150.0,1.82,18.1197,2717.96,cash,bank_deposit,no,,monthly,South Lawndale,True
+2026-10-21,Mexico,MXN,Western Union,150.0,5.85,17.6754,2651.31,credit_card,cash_pickup,no,,monthly,West Ridge,True
+2026-10-08,India,INR,Remitly,300.0,1.78,93.0559,27916.77,bank_account,mobile_wallet,no,,monthly,Portage Park,True
+2026-10-19,India,INR,Xoom,300.0,3.62,90.7644,27229.32,cash,cash_pickup,unsure,,monthly,Gage Park,True
+2026-10-22,Philippines,PHP,Remitly,150.0,1.76,61.5706,9235.59,bank_account,bank_deposit,no,,twice_monthly,South Lawndale,True
+2026-10-20,Philippines,PHP,Western Union,150.0,5.31,60.3191,9047.86,debit_card,bank_deposit,no,,weekly,Albany Park,True
+2026-10-02,Mexico,MXN,MoneyGram,200.0,4.7,18.0892,3617.84,bank_account,bank_deposit,no,,monthly,Rogers Park,True
+2026-10-21,India,INR,MoneyGram,250.0,4.63,92.1736,23043.4,cash,bank_deposit,no,,twice_monthly,West Ridge,True
+2026-11-10,Mexico,MXN,Western Union,100.0,3.8,18.0872,1808.72,debit_card,bank_deposit,no,,monthly,Chicago Lawn,True
+2026-10-26,Mexico,MXN,Wise,200.0,0.42,18.3572,3671.44,debit_card,mobile_wallet,no,,monthly,Archer Heights,True
+2026-11-05,India,INR,Ria,250.0,3.2,92.1675,23041.88,debit_card,bank_deposit,no,,monthly,Rogers Park,True
+2026-11-03,India,INR,MoneyGram,200.0,4.18,91.9574,18391.48,bank_account,mobile_wallet,no,,monthly,Hermosa,True
+2026-10-02,India,INR,Western Union,300.0,4.4,91.3388,27401.64,bank_account,bank_deposit,no,,monthly,Portage Park,True
+2026-10-11,India,INR,MoneyGram,100.0,5.25,91.8461,9184.61,credit_card,bank_deposit,no,,few_per_year,South Lawndale,True
+2026-10-11,Mexico,MXN,MoneyGram,500.0,4.48,17.8307,8915.35,debit_card,cash_pickup,no,,few_per_year,Gage Park,True
+2026-10-28,Mexico,MXN,Western Union,300.0,5.5,17.5535,5266.05,cash,cash_pickup,no,,twice_monthly,Chicago Lawn,True
+2026-10-08,India,INR,Wise,500.0,2.96,93.6854,46842.7,bank_account,bank_deposit,no,,monthly,Portage Park,True
+2026-10-16,India,INR,Western Union,300.0,5.63,90.9153,27274.59,bank_account,bank_deposit,no,,twice_monthly,Edgewater,True
+2026-10-08,Mexico,MXN,Wise,150.0,1.69,18.2901,2743.51,bank_account,mobile_wallet,no,,monthly,Brighton Park,True
+2026-10-20,Mexico,MXN,Remitly,600.0,1.83,18.1979,10918.74,credit_card,cash_pickup,no,,twice_monthly,West Ridge,True
+2026-10-26,Mexico,MXN,Ria,500.0,2.64,17.7777,8888.85,bank_account,cash_pickup,no,,twice_monthly,Brighton Park,True
+2026-10-29,Mexico,MXN,Wise,300.0,2.54,18.5221,5556.63,bank_account,bank_deposit,no,,monthly,West Ridge,True
+2026-11-10,Mexico,MXN,MoneyGram,150.0,3.85,17.6167,2642.51,debit_card,bank_deposit,no,,twice_monthly,Gage Park,True
+2026-10-27,Mexico,MXN,Remitly,250.0,1.76,18.0863,4521.58,cash,bank_deposit,no,,twice_monthly,Avondale,True
+2026-10-12,Philippines,PHP,Wise,500.0,1.66,62.757,31378.5,bank_account,bank_deposit,no,,weekly,Albany Park,True
+2026-10-22,Mexico,MXN,MoneyGram,600.0,3.31,17.7424,10645.44,debit_card,cash_pickup,no,,weekly,Chicago Lawn,True
+2026-11-09,India,INR,Remitly,250.0,1.36,92.369,23092.25,bank_account,bank_deposit,no,,monthly,South Lawndale,True
+2026-10-14,India,INR,Ria,100.0,3.96,92.6391,9263.91,credit_card,mobile_wallet,no,,monthly,Brighton Park,True
+2026-10-12,Mexico,MXN,Ria,500.0,3.07,18.2312,9115.6,cash,bank_deposit,no,,monthly,Albany Park,True
+2026-10-21,Mexico,MXN,Xoom,400.0,3.6,18.0798,7231.92,cash,cash_pickup,yes,4.0,monthly,South Lawndale,True
+2026-10-26,Mexico,MXN,Western Union,300.0,4.97,17.5328,5259.84,cash,bank_deposit,unsure,,twice_monthly,Albany Park,True
+2026-11-02,India,INR,Wise,500.0,1.94,94.9649,47482.45,bank_account,bank_deposit,no,,few_per_year,West Ridge,True
+2026-10-17,Mexico,MXN,Remitly,300.0,3.01,17.8408,5352.24,bank_account,bank_deposit,no,,few_per_year,Lower West Side,True
+2026-11-03,Mexico,MXN,Wise,150.0,4.49,18.5221,2778.31,bank_account,bank_deposit,no,,twice_monthly,Brighton Park,True
+2026-10-26,Philippines,PHP,Remitly,400.0,2.79,61.4963,24598.52,bank_account,bank_deposit,no,,monthly,Avondale,True
+2026-10-04,Mexico,MXN,Remitly,200.0,1.94,18.3222,3664.44,bank_account,cash_pickup,no,,monthly,Portage Park,True
+2026-10-11,Mexico,MXN,MoneyGram,200.0,5.82,17.5818,3516.36,bank_account,bank_deposit,no,,twice_monthly,South Lawndale,True
+2026-11-04,Mexico,MXN,Western Union,600.0,4.0,17.7692,10661.52,cash,bank_deposit,no,,weekly,Avondale,True
+2026-10-17,Mexico,MXN,Wise,200.0,2.45,18.4709,3694.18,bank_account,cash_pickup,no,,twice_monthly,South Lawndale,True
+2026-11-01,Mexico,MXN,Wise,150.0,1.75,18.3559,2753.38,bank_account,bank_deposit,no,,twice_monthly,Brighton Park,True
+2026-10-29,Philippines,PHP,Ria,300.0,2.76,61.3203,18396.09,debit_card,bank_deposit,no,,few_per_year,Albany Park,True
+2026-10-11,Mexico,MXN,Wise,200.0,2.47,18.5028,3700.56,debit_card,cash_pickup,no,,twice_monthly,Brighton Park,True
+2026-10-19,Mexico,MXN,Wise,300.0,4.59,18.3544,5506.32,debit_card,cash_pickup,no,,monthly,Archer Heights,True
+2026-10-23,Mexico,MXN,Ria,250.0,4.0,18.2036,4550.9,cash,cash_pickup,no,,monthly,West Ridge,True
+2026-10-23,Mexico,MXN,Xoom,500.0,3.72,17.8656,8932.8,bank_account,cash_pickup,no,,monthly,Hermosa,True
+2026-10-07,Philippines,PHP,Xoom,250.0,3.91,60.9284,15232.1,cash,bank_deposit,no,,twice_monthly,West Ridge,True
+2026-10-11,Mexico,MXN,Ria,400.0,3.05,18.0807,7232.28,cash,bank_deposit,no,,monthly,Gage Park,True
+2026-10-22,Philippines,PHP,Remitly,150.0,2.02,62.6828,9402.42,bank_account,mobile_wallet,no,,monthly,Gage Park,True
+2026-10-27,Mexico,MXN,MoneyGram,400.0,4.2,18.0132,7205.28,debit_card,cash_pickup,no,,weekly,Brighton Park,True
+2026-10-14,Mexico,MXN,Western Union,150.0,4.09,17.8856,2682.84,debit_card,bank_deposit,no,,twice_monthly,South Lawndale,True
+2026-11-07,Mexico,MXN,Western Union,200.0,5.44,17.88,3576.0,bank_account,cash_pickup,no,,weekly,West Ridge,True
+2026-10-30,Mexico,MXN,Xoom,150.0,2.66,18.0695,2710.43,debit_card,cash_pickup,no,,monthly,South Lawndale,True
+2026-10-18,Mexico,MXN,Xoom,300.0,4.59,17.9828,5394.84,cash,cash_pickup,yes,3.0,few_per_year,South Lawndale,True
+2026-10-03,Mexico,MXN,Wise,200.0,2.2,18.5221,3704.42,bank_account,bank_deposit,no,,twice_monthly,Portage Park,True
+2026-10-13,Philippines,PHP,Ria,500.0,3.36,61.5391,30769.55,credit_card,mobile_wallet,no,,monthly,Lower West Side,True
+2026-10-17,Mexico,MXN,Western Union,150.0,4.98,17.7636,2664.54,debit_card,bank_deposit,no,,weekly,Avondale,True
+2026-10-15,Mexico,MXN,Ria,500.0,2.99,18.1139,9056.95,bank_account,cash_pickup,no,,monthly,Belmont Cragin,True
+2026-10-11,Mexico,MXN,Western Union,300.0,4.19,17.8362,5350.86,debit_card,bank_deposit,no,,monthly,Belmont Cragin,True
+2026-11-06,Mexico,MXN,MoneyGram,200.0,4.35,17.8681,3573.62,cash,cash_pickup,unsure,,few_per_year,Chicago Lawn,True
+2026-10-01,Philippines,PHP,Ria,200.0,3.23,61.8513,12370.26,bank_account,bank_deposit,no,,monthly,South Lawndale,True
+2026-10-17,India,INR,Remitly,600.0,0.99,91.9985,55199.1,cash,cash_pickup,yes,6.0,twice_monthly,Archer Heights,True
+2026-10-22,Mexico,MXN,MoneyGram,600.0,4.06,18.0472,10828.32,cash,cash_pickup,unsure,,few_per_year,Brighton Park,True
+2026-10-31,Mexico,MXN,Western Union,400.0,5.0,17.8685,7147.4,credit_card,mobile_wallet,no,,twice_monthly,South Lawndale,True
+2026-10-25,India,INR,MoneyGram,300.0,4.65,91.6975,27509.25,bank_account,mobile_wallet,no,,monthly,South Lawndale,True
+2026-10-20,Mexico,MXN,Western Union,300.0,4.72,17.762,5328.6,cash,bank_deposit,unsure,,twice_monthly,Chicago Lawn,True
+2026-10-19,Mexico,MXN,MoneyGram,300.0,4.65,17.9363,5380.89,debit_card,bank_deposit,no,,monthly,Chicago Lawn,True
+2026-10-26,Mexico,MXN,Wise,300.0,2.69,18.3703,5511.09,debit_card,cash_pickup,no,,twice_monthly,Albany Park,True
+2026-11-02,Philippines,PHP,Ria,300.0,3.24,61.8782,18563.46,bank_account,bank_deposit,no,,twice_monthly,Chicago Lawn,True
+2026-10-04,Philippines,PHP,MoneyGram,300.0,4.3,61.0395,18311.85,credit_card,bank_deposit,no,,monthly,Chicago Lawn,True
+2026-11-04,India,INR,Ria,500.0,3.25,91.8407,45920.35,credit_card,bank_deposit,no,,few_per_year,Rogers Park,True
+2026-10-27,Mexico,MXN,Remitly,600.0,0.49,18.2549,10952.94,cash,bank_deposit,yes,6.0,monthly,Archer Heights,True
+2026-10-02,Philippines,PHP,MoneyGram,200.0,3.77,60.9896,12197.92,bank_account,mobile_wallet,no,,twice_monthly,Brighton Park,True
+2026-10-14,Mexico,MXN,MoneyGram,200.0,4.02,17.8359,3567.18,cash,bank_deposit,yes,2.0,twice_monthly,Belmont Cragin,True
+2026-10-05,Mexico,MXN,Ria,150.0,2.89,17.9936,2699.04,bank_account,bank_deposit,no,,monthly,West Ridge,True
+2026-10-22,Mexico,MXN,MoneyGram,150.0,4.74,17.9592,2693.88,bank_account,cash_pickup,no,,monthly,South Lawndale,True
+2026-10-28,Mexico,MXN,Western Union,400.0,6.69,17.8821,7152.84,bank_account,cash_pickup,no,,monthly,South Lawndale,True
+2026-10-04,Mexico,MXN,Ria,150.0,3.23,18.0402,2706.03,debit_card,cash_pickup,no,,monthly,Belmont Cragin,True
+2026-10-10,Mexico,MXN,Remitly,500.0,2.0,18.1731,9086.55,credit_card,bank_deposit,no,,monthly,Chicago Lawn,True
+2026-11-10,Mexico,MXN,Remitly,150.0,1.74,18.3771,2756.56,bank_account,bank_deposit,no,,weekly,Chicago Lawn,True
+2026-10-12,Mexico,MXN,Ria,600.0,3.96,18.154,10892.4,bank_account,cash_pickup,no,,monthly,Gage Park,True
+2026-11-07,Mexico,MXN,MoneyGram,400.0,4.17,17.6388,7055.52,bank_account,bank_deposit,no,,monthly,Archer Heights,True
+2026-10-21,Mexico,MXN,Xoom,250.0,4.84,17.8371,4459.27,cash,bank_deposit,no,,monthly,Lower West Side,True
+2026-10-28,Mexico,MXN,MoneyGram,300.0,3.67,18.0054,5401.62,bank_account,mobile_wallet,no,,monthly,Belmont Cragin,True
+2026-10-24,Mexico,MXN,MoneyGram,100.0,4.55,18.0199,1801.99,cash,bank_deposit,no,,monthly,South Lawndale,True
+2026-10-20,Mexico,MXN,Remitly,500.0,3.4,18.2844,9142.2,cash,bank_deposit,yes,5.0,few_per_year,Lower West Side,True
+2026-11-09,Mexico,MXN,Western Union,100.0,5.44,17.7378,1773.78,bank_account,mobile_wallet,no,,monthly,South Lawndale,True
+2026-10-05,India,INR,Ria,600.0,3.89,92.4582,55474.92,bank_account,bank_deposit,no,,few_per_year,Hermosa,True
+2026-10-19,Mexico,MXN,Remitly,300.0,2.84,18.2077,5462.31,bank_account,cash_pickup,no,,monthly,Archer Heights,True
+2026-10-11,India,INR,Remitly,200.0,2.75,93.8717,18774.34,cash,bank_deposit,unsure,,monthly,Avondale,True
+2026-10-19,Mexico,MXN,Xoom,300.0,4.37,18.1105,5433.15,debit_card,cash_pickup,no,,monthly,South Lawndale,True
+2026-10-02,Mexico,MXN,Western Union,400.0,4.55,17.7939,7117.56,cash,cash_pickup,no,,few_per_year,Brighton Park,True
+2026-11-05,Mexico,MXN,MoneyGram,150.0,4.57,17.8903,2683.55,debit_card,bank_deposit,no,,twice_monthly,Gage Park,True
+2026-10-09,Mexico,MXN,Ria,150.0,3.64,18.1107,2716.61,cash,cash_pickup,unsure,,twice_monthly,Brighton Park,True
+2026-10-31,Mexico,MXN,Western Union,250.0,4.23,17.869,4467.25,cash,cash_pickup,unsure,,weekly,West Ridge,True
+2026-10-18,Mexico,MXN,Xoom,500.0,4.97,17.909,8954.5,bank_account,bank_deposit,no,,monthly,Rogers Park,True
+2026-10-20,Philippines,PHP,Western Union,400.0,3.9,59.9396,23975.84,credit_card,bank_deposit,no,,twice_monthly,Lower West Side,True
+2026-10-04,Philippines,PHP,Western Union,300.0,4.91,60.2349,18070.47,credit_card,mobile_wallet,no,,few_per_year,Gage Park,True
+2026-10-21,Mexico,MXN,Wise,200.0,2.61,18.4381,3687.62,bank_account,cash_pickup,no,,weekly,Belmont Cragin,True
+2026-11-01,Mexico,MXN,MoneyGram,300.0,3.43,17.9255,5377.65,cash,cash_pickup,no,,few_per_year,Belmont Cragin,True
+2026-11-03,Mexico,MXN,Remitly,300.0,2.38,18.3151,5494.53,credit_card,cash_pickup,no,,twice_monthly,Archer Heights,True
+2026-10-31,Philippines,PHP,Western Union,100.0,3.3,60.0191,6001.91,cash,bank_deposit,no,,monthly,Avondale,True
+2026-10-14,India,INR,MoneyGram,150.0,4.45,91.0766,13661.49,debit_card,bank_deposit,no,,monthly,Avondale,True
+2026-10-09,Mexico,MXN,Remitly,500.0,1.51,18.2298,9114.9,bank_account,mobile_wallet,no,,monthly,Avondale,True
+2026-10-26,Mexico,MXN,MoneyGram,300.0,4.17,17.606,5281.8,debit_card,bank_deposit,no,,twice_monthly,Archer Heights,True
+2026-10-16,Mexico,MXN,Ria,600.0,2.38,18.1613,10896.78,debit_card,cash_pickup,no,,monthly,Hermosa,True
+2026-10-15,Philippines,PHP,MoneyGram,150.0,5.31,61.462,9219.3,cash,bank_deposit,yes,1.5,few_per_year,West Ridge,True
+2026-11-10,Mexico,MXN,Ria,250.0,4.28,18.2465,4561.62,bank_account,cash_pickup,no,,weekly,Hermosa,True
+2026-10-27,India,INR,MoneyGram,150.0,4.61,93.2297,13984.45,bank_account,cash_pickup,no,,weekly,Avondale,True
+2026-10-15,Mexico,MXN,Remitly,500.0,2.4,18.3277,9163.85,cash,cash_pickup,yes,5.0,twice_monthly,Avondale,True
+2026-11-03,Mexico,MXN,MoneyGram,200.0,3.91,17.9214,3584.28,debit_card,cash_pickup,no,,monthly,Norwood Park,True
+2026-10-26,Mexico,MXN,Ria,250.0,3.77,18.1997,4549.93,cash,mobile_wallet,no,,monthly,Avondale,True
+2026-10-02,India,INR,Western Union,100.0,6.67,92.5839,9258.39,cash,bank_deposit,yes,1.0,monthly,Chicago Lawn,True
+2026-10-24,Mexico,MXN,Western Union,100.0,5.46,17.5276,1752.76,cash,bank_deposit,yes,1.0,monthly,Brighton Park,True
+2026-10-26,Mexico,MXN,Xoom,400.0,3.07,17.909,7163.6,bank_account,cash_pickup,no,,few_per_year,Rogers Park,True
+2026-10-20,Mexico,MXN,Western Union,150.0,5.45,17.7354,2660.31,cash,bank_deposit,yes,1.5,weekly,Brighton Park,True
+2026-10-23,Philippines,PHP,MoneyGram,300.0,4.78,60.2957,18088.71,cash,bank_deposit,yes,3.0,twice_monthly,Albany Park,True
+2026-11-08,Philippines,PHP,Western Union,200.0,4.79,60.4235,12084.7,bank_account,cash_pickup,no,,few_per_year,Belmont Cragin,True
+2026-11-08,Mexico,MXN,MoneyGram,400.0,4.11,17.9292,7171.68,bank_account,bank_deposit,no,,monthly,South Lawndale,True
+2026-11-02,Philippines,PHP,Western Union,400.0,5.39,60.3963,24158.52,bank_account,mobile_wallet,no,,monthly,Archer Heights,True
+2026-10-02,Philippines,PHP,Western Union,600.0,5.69,61.0175,36610.5,cash,bank_deposit,no,,monthly,Belmont Cragin,True
+2026-10-07,Mexico,MXN,MoneyGram,300.0,5.25,17.8221,5346.63,credit_card,cash_pickup,no,,twice_monthly,Archer Heights,True
+2026-10-18,Philippines,PHP,Western Union,300.0,4.54,60.6596,18197.88,bank_account,bank_deposit,no,,twice_monthly,Portage Park,True
+2026-10-26,Philippines,PHP,Xoom,200.0,3.59,60.8738,12174.76,credit_card,mobile_wallet,no,,monthly,Albany Park,True
+2026-10-09,Mexico,MXN,Western Union,600.0,5.13,17.8695,10721.7,debit_card,cash_pickup,no,,monthly,Gage Park,True
+2026-10-02,India,INR,Western Union,250.0,5.31,90.8242,22706.05,debit_card,bank_deposit,no,,monthly,Avondale,True
+2026-11-03,Mexico,MXN,Remitly,100.0,0.79,18.0395,1803.95,debit_card,cash_pickup,no,,monthly,Albany Park,True
+2026-11-10,Mexico,MXN,Western Union,150.0,4.04,17.7384,2660.76,bank_account,bank_deposit,no,,twice_monthly,Portage Park,True
+2026-10-09,Mexico,MXN,MoneyGram,300.0,4.43,17.9705,5391.15,debit_card,cash_pickup,no,,few_per_year,Archer Heights,True
+2026-10-13,Mexico,MXN,Ria,150.0,3.1,18.2418,2736.27,debit_card,bank_deposit,no,,monthly,Archer Heights,True
+2026-10-26,Mexico,MXN,Western Union,200.0,5.69,17.6474,3529.48,credit_card,cash_pickup,no,,monthly,Gage Park,True
+2026-10-13,Mexico,MXN,Western Union,250.0,5.27,18.077,4519.25,bank_account,bank_deposit,no,,few_per_year,Chicago Lawn,True
+2026-10-31,Mexico,MXN,Remitly,100.0,0.49,18.1251,1812.51,bank_account,mobile_wallet,no,,weekly,West Ridge,True
+2026-11-08,Mexico,MXN,Wise,250.0,2.67,18.2229,4555.72,bank_account,bank_deposit,no,,few_per_year,West Ridge,True
+2026-11-10,Philippines,PHP,Western Union,150.0,4.75,60.1809,9027.14,debit_card,bank_deposit,no,,few_per_year,South Lawndale,True
+2026-10-18,Mexico,MXN,Western Union,300.0,5.03,17.7888,5336.64,credit_card,bank_deposit,no,,monthly,South Lawndale,True
+2026-10-09,India,INR,Remitly,500.0,2.66,93.5963,46798.15,bank_account,mobile_wallet,no,,monthly,Norwood Park,True
+2026-10-14,Mexico,MXN,Remitly,200.0,1.7,18.1885,3637.7,cash,cash_pickup,yes,2.0,monthly,Hermosa,True
+2026-10-26,Philippines,PHP,Remitly,200.0,0.29,61.9962,12399.24,bank_account,bank_deposit,no,,weekly,Avondale,True
+2026-10-29,Mexico,MXN,Wise,250.0,3.03,18.5221,4630.52,debit_card,bank_deposit,no,,monthly,Hermosa,True
+2026-11-10,Mexico,MXN,Remitly,600.0,2.56,18.513,11107.8,bank_account,bank_deposit,no,,monthly,Archer Heights,True
+2026-10-02,Mexico,MXN,Xoom,400.0,4.94,17.859,7143.6,cash,bank_deposit,no,,twice_monthly,Archer Heights,True
+2026-11-02,Philippines,PHP,Western Union,300.0,5.81,60.3376,18101.28,bank_account,bank_deposit,no,,monthly,Chicago Lawn,True
+2026-10-19,India,INR,Western Union,500.0,5.5,91.8711,45935.55,cash,cash_pickup,no,,twice_monthly,Archer Heights,True
+2026-10-09,Mexico,MXN,Remitly,100.0,2.64,18.3586,1835.86,cash,bank_deposit,yes,1.0,monthly,Archer Heights,True
+2026-10-20,India,INR,Western Union,300.0,4.18,90.5109,27153.27,debit_card,bank_deposit,no,,monthly,Belmont Cragin,True
+2026-10-29,Mexico,MXN,Western Union,200.0,4.56,17.8212,3564.24,cash,cash_pickup,no,,monthly,Gage Park,True
+2026-11-01,India,INR,Xoom,600.0,3.61,92.1108,55266.48,cash,bank_deposit,no,,monthly,South Lawndale,True
+2026-11-10,Mexico,MXN,Ria,200.0,3.56,18.0387,3607.74,debit_card,mobile_wallet,no,,few_per_year,Archer Heights,True
+2026-10-25,India,INR,Xoom,500.0,3.96,91.6293,45814.65,bank_account,bank_deposit,no,,monthly,Hermosa,True
+2026-10-14,Mexico,MXN,MoneyGram,150.0,5.3,18.0835,2712.53,cash,mobile_wallet,no,,twice_monthly,Brighton Park,True
+2026-10-14,Mexico,MXN,Ria,400.0,3.06,18.031,7212.4,cash,cash_pickup,unsure,,few_per_year,Chicago Lawn,True
+2026-11-04,Mexico,MXN,Ria,600.0,4.29,18.0793,10847.58,cash,bank_deposit,yes,6.0,few_per_year,Albany Park,True
+2026-11-07,India,INR,Western Union,150.0,5.59,90.5869,13588.03,debit_card,bank_deposit,no,,twice_monthly,Portage Park,True
+2026-11-01,Mexico,MXN,Western Union,500.0,5.52,17.546,8773.0,cash,cash_pickup,no,,weekly,West Ridge,True
+2026-10-21,Philippines,PHP,Remitly,600.0,1.22,61.5752,36945.12,cash,bank_deposit,yes,6.0,monthly,Belmont Cragin,True
+2026-10-28,Mexico,MXN,Ria,300.0,3.65,17.9302,5379.06,debit_card,cash_pickup,no,,few_per_year,Gage Park,True
+2026-11-06,Mexico,MXN,Wise,150.0,2.21,18.233,2734.95,bank_account,cash_pickup,no,,monthly,Archer Heights,True
+2026-10-19,India,INR,MoneyGram,100.0,5.61,91.4535,9145.35,bank_account,bank_deposit,no,,monthly,Lower West Side,True
+2026-10-13,Mexico,MXN,Remitly,150.0,2.24,18.3805,2757.08,cash,cash_pickup,yes,1.5,few_per_year,Albany Park,True
+2026-10-22,Philippines,PHP,Remitly,600.0,0.42,61.5326,36919.56,cash,bank_deposit,no,,monthly,Rogers Park,True
+2026-10-16,Philippines,PHP,MoneyGram,150.0,2.82,59.6345,8945.18,credit_card,bank_deposit,no,,monthly,West Ridge,True
+2026-11-09,India,INR,Western Union,200.0,4.38,90.3701,18074.02,bank_account,mobile_wallet,no,,monthly,Brighton Park,True
+2026-10-05,India,INR,Western Union,500.0,3.78,92.3104,46155.2,cash,bank_deposit,yes,5.0,monthly,Brighton Park,True
+2026-10-07,Mexico,MXN,Western Union,300.0,4.18,17.979,5393.7,debit_card,cash_pickup,no,,monthly,Gage Park,True
+2026-10-18,Philippines,PHP,Western Union,400.0,4.43,59.4727,23789.08,bank_account,bank_deposit,no,,few_per_year,Belmont Cragin,True
+2026-10-21,India,INR,MoneyGram,500.0,5.54,93.0032,46501.6,bank_account,cash_pickup,no,,twice_monthly,Gage Park,True
+2026-10-23,Philippines,PHP,Ria,500.0,3.78,61.9388,30969.4,debit_card,bank_deposit,no,,twice_monthly,Brighton Park,True
+2026-10-08,Mexico,MXN,MoneyGram,300.0,3.94,17.9363,5380.89,cash,bank_deposit,no,,monthly,West Ridge,True
+2026-10-25,Mexico,MXN,Ria,150.0,4.0,18.108,2716.2,cash,bank_deposit,no,,twice_monthly,Portage Park,True
+2026-10-18,Mexico,MXN,Remitly,600.0,2.11,18.2346,10940.76,bank_account,cash_pickup,no,,weekly,Belmont Cragin,True
+2026-10-28,Mexico,MXN,Remitly,250.0,3.69,18.1513,4537.82,debit_card,cash_pickup,no,,few_per_year,South Lawndale,True
+2026-10-04,Mexico,MXN,Remitly,300.0,3.23,18.3166,5494.98,credit_card,bank_deposit,no,,monthly,Rogers Park,True
+2026-10-26,Mexico,MXN,Ria,150.0,3.89,18.0996,2714.94,bank_account,cash_pickup,no,,twice_monthly,Brighton Park,True
+2026-10-22,Mexico,MXN,Xoom,100.0,4.6,17.7077,1770.77,debit_card,bank_deposit,no,,monthly,South Lawndale,True
+2026-11-01,Mexico,MXN,MoneyGram,400.0,4.62,18.1403,7256.12,debit_card,bank_deposit,no,,twice_monthly,Albany Park,True
+2026-10-23,Mexico,MXN,Ria,600.0,4.84,18.1194,10871.64,cash,cash_pickup,no,,twice_monthly,Gage Park,True

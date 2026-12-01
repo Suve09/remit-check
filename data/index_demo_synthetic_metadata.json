@@ -1,0 +1,15 @@
+{
+  "rows_in": 200,
+  "rows_used": 200,
+  "rows_rejected": {},
+  "cells_before_suppression": 44,
+  "cells_suppressed": 28,
+  "cells_published": 16,
+  "min_entries_per_cell": 5,
+  "rpw_period": "2025_3Q",
+  "provider_cells_suppressed": 4,
+  "provider_cells_published": 14,
+  "is_synthetic": true,
+  "source_file": "demo_synthetic.csv",
+  "built_at": "2026-11-30T14:49:41+00:00"
+}
