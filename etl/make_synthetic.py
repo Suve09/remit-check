@@ -21,6 +21,23 @@ CORRIDORS = {
     "Philippines": {"currency": "PHP", "mid": 58.0, "weight": 0.18},
 }
 
+# Use the REAL recent mid-market rates saved in data/rates_cache.csv (made when you run build_index.py),
+# so the fake receipts sit near today's real rates. If the cache is missing, the rough numbers above are used.
+def recent_real_mids(path="data/rates_cache.csv"):
+    mids = {}
+    if os.path.exists(path):
+        cache = pd.read_csv(path)
+        cache = cache[cache["rate_date"] >= "2026-10-01"]
+        for cur, g in cache.groupby("currency"):
+            mids[cur] = float(g["usd_to_local"].median())
+    return mids
+
+
+_REAL = recent_real_mids()
+for _info in CORRIDORS.values():
+    _info["mid"] = _REAL.get(_info["currency"], _info["mid"])
+print("mid rates used:", {i["currency"]: round(i["mid"], 4) for i in CORRIDORS.values()})
+
 # provider: (typical fee in dollars, typical exchange-rate margin as a fraction)
 PROVIDERS = {
     "Western Union": (5.0, 0.040),
