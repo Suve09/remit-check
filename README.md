@@ -9,7 +9,7 @@ Built for the Chicago Education Advocacy Cooperative (ChiEAC) during the Oct–D
 Status: Working prototype (v1.0 release candidate). The index and dashboard currently use clearly labeled synthetic demo data. Real community survey data will replace it as responses reach the privacy threshold.
 
 Try it
-Live app: ADD_APP_URL_HERE
+Live app: https://remit-check-fycdumy9azn7e7ftbjs2sx.streamlit.app/
 Dashboard (synthetic demo data): https://public.tableau.com/app/profile/suvekshya.neupane/viz/Book1_17640007747120/RemitCheckCommunityCorridorPriceIndex
 How the numbers are calculated: docs/methodology.md
 What it does
