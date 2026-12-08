@@ -107,3 +107,9 @@ def test_provider_table_hides_small_groups_and_carries_benchmark():
     assert list(table["provider"]) == ["Ria"]
     assert dropped == 1
     assert table.loc[0, "rpw_corridor_median_pct"] == 4.0
+
+
+def test_provider_table_leaves_out_other():
+    rows = [row(provider="Other") for _ in range(6)] + [row(provider="Ria") for _ in range(5)]
+    table, _ = build_provider_table(survey(rows), fake_mid, RPW)
+    assert list(table["provider"]) == ["Ria"]
