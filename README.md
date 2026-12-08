@@ -17,7 +17,6 @@ Built for the [Chicago Education Advocacy Cooperative (ChiEAC)](https://www.chie
 ## What it does
 
 - **Transfer cost calculator (EN/ES):** enter a transfer from a receipt and get the total cost (fee + exchange-rate loss + tax), the cost as a percent, and the yearly cost.
-- **World Bank benchmark:** compares your cost with the World Bank Remittance Prices Worldwide median for the same corridor.
 - **Community Corridor Price Index:** anonymized community submissions by corridor, neighborhood, and quarter. Groups with fewer than 5 entries are hidden.
 - **Provider table:** median cost by provider and corridor (same privacy rule).
 - **About page:** plain-language explanation of the method, in English and Spanish.
